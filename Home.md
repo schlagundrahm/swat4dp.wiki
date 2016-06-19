@@ -1,6 +1,6 @@
 # Welcome to the swat4dp wiki
 
-The swat4dp project is an IBM DataPower Gateway asset originally developed by a small and neat software engineering company called [schlag&amp;rahm] based in Winterthur, Switzerland.
+The swat4dp project is an IBM DataPower Gateway asset originally developed by a small and neat software engineering company called [[schlag&rahm]] based in Winterthur, Switzerland.
 
 The name swat4dp is an acronym and stands for "schlag&rahm WebSphere Administration Toolkit for DataPower".
 
