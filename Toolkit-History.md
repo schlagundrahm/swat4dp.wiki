@@ -1,6 +1,6 @@
 # The first toolkit later know as Swat4WAS
 Based on its expertise and knowledge on …
-* common WebSphere Applicaton Server (WAS) administration tasks
+* common WebSphere&reg; Applicaton Server (WAS) administration tasks
 * customer needs and pain points
 * shell programming
 * Java programming
