@@ -1,4 +1,3 @@
-# Swat4DP Main Concepts
 * make use of the SOMA interface
 * use cURL executable or ml-ant-http for device interaction
 * make use of a standard IDE (Eclipse-based)
