@@ -4,6 +4,7 @@ The swat4dp project is an IBM&reg; DataPower&reg; Gateway asset originally devel
 
 The name swat4dp is an acronym and stands for "schlag&rahm WebSphere Administration Toolkit for DataPower".
 
-[[History|Toolkit History]] on the toolkit
-
-Swat4DP [[Main Concepts]] and [[Features]]
+### [[History|Toolkit History]] on the toolkit
+### [[Main Concepts]] and [[Features]]
+### [[Modules]] and [[Dependencies]]
+### [[Project Structure]]
