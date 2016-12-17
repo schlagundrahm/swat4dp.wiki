@@ -6,4 +6,4 @@ The name swat4dp is an acronym and stands for "schlag&rahm WebSphere Administrat
 
 [[History|Toolkit History]] on the toolkit
 
-Swat4DP [[Main Concepts]]
+Swat4DP [[Main Concepts]] and [[Features]]
