@@ -1,6 +1,6 @@
 ## Company Background
 
-* schlag&rahm was founded 1997 by Reto Hirt in Winterthur (Switzerland)
+* [[schlag&rahm|http://www.schlagundrahm.ch]] was founded 1997 by Reto Hirt in Winterthur (Switzerland)
 * specialized in Java development (design/architecture/implementation)
 * early engagement with IBM's WebSphere Application Server with various customers
 * acquires deep knowledge in WAS administration and performance tuning
